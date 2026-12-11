@@ -1,0 +1,17 @@
+[package]
+name = "repo2md"
+version = "0.1.0"
+edition = "2021"
+description = "Converte uma pasta ou repositório em Markdown e reconstitui a pasta a partir desse Markdown"
+license = "GPL-3.0-only"
+
+[dependencies]
+anyhow = "1"
+encoding_rs = "0.8"
+globset = "0.4"
+ignore = "0.4"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
